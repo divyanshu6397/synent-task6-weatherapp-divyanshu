@@ -10,7 +10,6 @@ response = requests.get(url)
 
 data = response.json()
 
-print(data)
 
 if data["cod"] == 200:
 
